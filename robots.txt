@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /go/
+Sitemap: https://matveimrnn-sys.github.io/sitemap.xml
