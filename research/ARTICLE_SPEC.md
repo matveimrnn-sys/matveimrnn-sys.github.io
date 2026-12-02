@@ -47,6 +47,12 @@ ONLY via `/go/<slug>/` with these slugs: transistor, captivate, castmagic, opusc
 6. turn-podcast-into-short-clips-with-ai (How-to)
 7. auphonic-vs-adobe-podcast-enhance (Comparison)
 8. best-private-podcast-hosting (Buying guide)
+9. castmagic-alternatives (Buying guide)
+10. castos-vs-transistor (Comparison)
+11. descript-alternatives (Buying guide)
+12. opusclip-review (Review)
+13. alitu-review (Review)
+14. best-ai-show-notes-generator (Buying guide)
 
 ## Honesty rules (important: FTC + Google helpful-content)
 
