@@ -1,0 +1,15 @@
+{
+  "_comment": "Replace each 'url' with your personal affiliate link after approval. Until then links go to the product homepage. Every /go/<slug>/ page on the site redirects here.",
+  "transistor": {"name": "Transistor", "url": "https://transistor.fm/"},
+  "captivate":  {"name": "Captivate",  "url": "https://www.captivate.fm/"},
+  "castmagic":  {"name": "Castmagic",  "url": "https://www.castmagic.io/"},
+  "opusclip":   {"name": "OpusClip",   "url": "https://www.opus.pro/"},
+  "riverside":  {"name": "Riverside",  "url": "https://riverside.com/"},
+  "castos":     {"name": "Castos",     "url": "https://castos.com/"},
+  "libsyn":     {"name": "Libsyn",     "url": "https://libsyn.com/"},
+  "auphonic":   {"name": "Auphonic",   "url": "https://auphonic.com/"},
+  "alitu":      {"name": "Alitu",      "url": "https://alitu.com/"},
+  "descript":   {"name": "Descript",   "url": "https://www.descript.com/"},
+  "buzzsprout": {"name": "Buzzsprout", "url": "https://www.buzzsprout.com/"},
+  "fireflies":  {"name": "Fireflies.ai", "url": "https://fireflies.ai/"}
+}
